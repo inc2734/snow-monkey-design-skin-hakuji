@@ -2,8 +2,8 @@
 /**
  * Plugin name: [ Snow Monkey Design Skin ] Hakuji
  * Description: A design skin of the Snow Monkey.
- * Version: 1.1.4
- * Tested up to: 6.7
+ * Version: 1.1.5
+ * Tested up to: 7.2
  * Requires at least: 6.7
  * Requires PHP: 7.4
  *
